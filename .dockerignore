@@ -1,6 +1,6 @@
 .venv/
 .git/
-frontend/node_modules/
-data/
-artifacts/checkpoints/*_last.pt
-__pycache__/
+/frontend/node_modules/
+/data/
+/artifacts/checkpoints/*_last.pt
+**/__pycache__/
