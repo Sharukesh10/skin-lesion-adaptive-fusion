@@ -8,7 +8,7 @@ venv/
 .pytest_cache/
 
 # Data (never commit HAM10000)
-data/
+/data/
 *.zip
 kaggle.json
 
