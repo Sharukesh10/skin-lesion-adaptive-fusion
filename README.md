@@ -1,3 +1,12 @@
+---
+title: DermaFuse AI
+emoji: 🔬
+colorFrom: teal
+colorTo: slate
+sdk: docker
+app_port: 7860
+---
+
 # Explainable Skin Lesion Classification Using Adaptive Image–Metadata Fusion
 
 B.Tech final-year project · RGM College of Engineering and Technology (Autonomous), Nandyal

@@ -1,0 +1,13 @@
+{
+  "run_name": "image_only_ce",
+  "fusion_mode": "image_only",
+  "loss": "ce",
+  "backbone": "efficientnet_b0",
+  "use_masking": false,
+  "best_epoch": 11,
+  "best_val_macro_f1": 0.6800036892185879,
+  "epochs_run": 17,
+  "checkpoint": "/content/drive/MyDrive/skin-lesion-adaptive-fusion/artifacts/checkpoints/image_only_ce.pt",
+  "params_total": 4369795,
+  "params_trainable": 4369795
+}

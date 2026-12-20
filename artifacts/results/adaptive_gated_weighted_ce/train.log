@@ -1,0 +1,29 @@
+[2026-12-20 13:52:50,921] INFO | ==============================================================================
+[2026-12-20 13:52:50,922] INFO | RUN adaptive_gated_weighted_ce | fusion=adaptive_gated loss=weighted_ce backbone=efficientnet_b0 masking=True device=cuda
+[2026-12-20 13:52:50,971] INFO | MetadataPreprocessor(in_dim=20, age median=50.0, mean=52.1, std=16.7, sex=['female', 'male'], loc(14)=['abdomen', 'acral', 'back', 'chest', 'ear', 'face', 'foot', 'genital', 'hand', 'lower extremity', 'neck', 'scalp', 'trunk', 'upper extremity'])
+[2026-12-20 13:52:50,980] INFO | Images from: /content/skin-lesion-adaptive-fusion/data/HAM10000/images_300
+[2026-12-20 13:52:51,140] INFO | Model params: total=4,522,115 trainable=4,522,115
+[2026-12-20 13:52:51,141] INFO | Class weights (balanced): {'akiec': 4.492, 'bcc': 2.763, 'bkl': 1.292, 'df': 14.046, 'mel': 1.29, 'nv': 0.213, 'vasc': 10.074}
+[2026-12-20 13:52:51,145] INFO | --resume given but adaptive_gated_weighted_ce_last.pt not found; starting fresh.
+[2026-12-20 13:53:59,652] INFO | ep 01/25 | loss 1.5966 | val loss 0.8761 acc 0.6873 bal-acc 0.5975 macro-F1 0.4901 AUC 0.9138 | g_img 0.744 | 68s * best
+[2026-12-20 13:55:07,697] INFO | ep 02/25 | loss 0.9448 | val loss 0.7793 acc 0.6906 bal-acc 0.6016 macro-F1 0.5412 AUC 0.9343 | g_img 0.799 | 68s * best
+[2026-12-20 13:56:17,720] INFO | ep 03/25 | loss 0.7202 | val loss 0.6390 acc 0.7422 bal-acc 0.6260 macro-F1 0.5912 AUC 0.9490 | g_img 0.814 | 70s * best
+[2026-12-20 13:57:27,339] INFO | ep 04/25 | loss 0.5712 | val loss 0.7356 acc 0.6932 bal-acc 0.6827 macro-F1 0.6338 AUC 0.9518 | g_img 0.820 | 69s * best
+[2026-12-20 13:58:37,307] INFO | ep 05/25 | loss 0.4895 | val loss 0.7280 acc 0.7245 bal-acc 0.6626 macro-F1 0.6391 AUC 0.9560 | g_img 0.812 | 69s * best
+[2026-12-20 13:59:47,842] INFO | ep 06/25 | loss 0.4549 | val loss 0.5720 acc 0.7846 bal-acc 0.6923 macro-F1 0.6651 AUC 0.9591 | g_img 0.813 | 70s * best
+[2026-12-20 14:00:57,391] INFO | ep 07/25 | loss 0.4174 | val loss 0.6594 acc 0.7507 bal-acc 0.6731 macro-F1 0.6435 AUC 0.9530 | g_img 0.819 | 69s (patience 5)
+[2026-12-20 14:02:08,510] INFO | ep 08/25 | loss 0.3441 | val loss 0.7065 acc 0.7272 bal-acc 0.6506 macro-F1 0.6306 AUC 0.9547 | g_img 0.819 | 71s (patience 4)
+[2026-12-20 14:03:16,748] INFO | ep 09/25 | loss 0.3245 | val loss 0.6627 acc 0.7572 bal-acc 0.6426 macro-F1 0.6544 AUC 0.9597 | g_img 0.819 | 68s (patience 3)
+[2026-12-20 14:04:27,502] INFO | ep 10/25 | loss 0.3059 | val loss 0.6515 acc 0.7676 bal-acc 0.6823 macro-F1 0.6627 AUC 0.9602 | g_img 0.846 | 70s (patience 2)
+[2026-12-20 14:05:35,303] INFO | ep 11/25 | loss 0.2717 | val loss 0.6178 acc 0.7963 bal-acc 0.6610 macro-F1 0.6733 AUC 0.9575 | g_img 0.827 | 67s * best
+[2026-12-20 14:06:46,013] INFO | ep 12/25 | loss 0.2397 | val loss 0.6383 acc 0.7937 bal-acc 0.6530 macro-F1 0.6590 AUC 0.9574 | g_img 0.829 | 70s (patience 5)
+[2026-12-20 14:07:53,409] INFO | ep 13/25 | loss 0.2269 | val loss 0.6698 acc 0.7898 bal-acc 0.6924 macro-F1 0.6814 AUC 0.9581 | g_img 0.825 | 67s * best
+[2026-12-20 14:09:01,345] INFO | ep 14/25 | loss 0.1993 | val loss 0.6269 acc 0.8133 bal-acc 0.6881 macro-F1 0.6940 AUC 0.9606 | g_img 0.812 | 68s * best
+[2026-12-20 14:10:08,703] INFO | ep 15/25 | loss 0.1778 | val loss 0.7049 acc 0.7924 bal-acc 0.6545 macro-F1 0.6567 AUC 0.9591 | g_img 0.834 | 67s (patience 5)
+[2026-12-20 14:11:15,687] INFO | ep 16/25 | loss 0.1625 | val loss 0.6455 acc 0.8035 bal-acc 0.6648 macro-F1 0.6706 AUC 0.9598 | g_img 0.820 | 67s (patience 4)
+[2026-12-20 14:12:24,402] INFO | ep 17/25 | loss 0.1506 | val loss 0.6633 acc 0.7996 bal-acc 0.6709 macro-F1 0.6782 AUC 0.9611 | g_img 0.824 | 68s (patience 3)
+[2026-12-20 14:13:31,000] INFO | ep 18/25 | loss 0.1564 | val loss 0.6630 acc 0.8120 bal-acc 0.6721 macro-F1 0.6864 AUC 0.9618 | g_img 0.823 | 66s (patience 2)
+[2026-12-20 14:14:38,924] INFO | ep 19/25 | loss 0.1381 | val loss 0.6474 acc 0.8205 bal-acc 0.6695 macro-F1 0.6902 AUC 0.9626 | g_img 0.814 | 68s (patience 1)
+[2026-12-20 14:15:45,562] INFO | ep 20/25 | loss 0.1229 | val loss 0.6557 acc 0.8238 bal-acc 0.6577 macro-F1 0.6845 AUC 0.9614 | g_img 0.814 | 66s (patience 0)
+[2026-12-20 14:15:45,840] INFO | Early stopping: no val_macro_f1 improvement for 6 epochs.
+[2026-12-20 14:15:46,251] INFO | Finished adaptive_gated_weighted_ce: best val_macro_f1=0.6940 at epoch 14 -> /content/drive/MyDrive/skin-lesion-adaptive-fusion/artifacts/checkpoints/adaptive_gated_weighted_ce.pt

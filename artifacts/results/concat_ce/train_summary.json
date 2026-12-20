@@ -1,0 +1,13 @@
+{
+  "run_name": "concat_ce",
+  "fusion_mode": "concat",
+  "loss": "ce",
+  "backbone": "efficientnet_b0",
+  "use_masking": true,
+  "best_epoch": 13,
+  "best_val_macro_f1": 0.6906699764213569,
+  "epochs_run": 19,
+  "checkpoint": "/content/drive/MyDrive/skin-lesion-adaptive-fusion/artifacts/checkpoints/concat_ce.pt",
+  "params_total": 4554883,
+  "params_trainable": 4554883
+}

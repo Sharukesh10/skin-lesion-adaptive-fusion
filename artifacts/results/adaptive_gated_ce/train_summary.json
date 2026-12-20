@@ -1,0 +1,13 @@
+{
+  "run_name": "adaptive_gated_ce",
+  "fusion_mode": "adaptive_gated",
+  "loss": "ce",
+  "backbone": "efficientnet_b0",
+  "use_masking": true,
+  "best_epoch": 13,
+  "best_val_macro_f1": 0.6952749755795645,
+  "epochs_run": 19,
+  "checkpoint": "/content/drive/MyDrive/skin-lesion-adaptive-fusion/artifacts/checkpoints/adaptive_gated_ce.pt",
+  "params_total": 4522115,
+  "params_trainable": 4522115
+}

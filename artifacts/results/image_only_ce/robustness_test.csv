@@ -1,0 +1,2 @@
+regime,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,macro_auc_ovr,mean_image_weight,mean_meta_weight
+Full metadata,0.8242343541944075,0.6409260092993022,0.7648839455881307,0.6409260092993022,0.6778827451167972,0.8154217075938218,0.9521912666932197,1.0,0.0

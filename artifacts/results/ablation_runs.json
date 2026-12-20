@@ -1,0 +1,10 @@
+{
+  "runs": [
+    "image_only_ce",
+    "image_only_weighted_ce",
+    "concat_ce",
+    "concat_weighted_ce",
+    "adaptive_gated_ce",
+    "adaptive_gated_weighted_ce"
+  ]
+}
