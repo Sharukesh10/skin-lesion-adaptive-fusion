@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (never commit HAM10000)
+data/
+*.zip
+kaggle.json
+
+# Artifacts: keep folder + small summaries, ignore heavy outputs
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/results/
+artifacts/results/*
+!artifacts/results/ablation_summary.csv
+!artifacts/results/ablation_summary.md
+*.pt
+*.pt.tmp
+*.joblib
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Web UI
+frontend/node_modules/
+frontend/*.tsbuildinfo
+# frontend/dist is committed so the demo runs without Node.js
